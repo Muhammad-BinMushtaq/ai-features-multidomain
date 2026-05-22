@@ -199,8 +199,7 @@ Each tool is defined in a `tools` object with:
 
 ### Required Files
 ```
-.env.local
-VITE_GROQ_API_KEY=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
+
 ```
 
 ### Installation & Running

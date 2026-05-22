@@ -197,10 +197,6 @@ Each tool is defined in a `tools` object with:
 
 ## Environment Setup
 
-### Required Files
-```
-
-```
 
 ### Installation & Running
 ```bash
